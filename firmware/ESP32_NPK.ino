@@ -6,11 +6,11 @@
 #include "addons/RTDBHelper.h"
 
 #define WIFI_SSID "XY"
-#define WIFI_PASSWORD "XYZ12345"
+#define WIFI_PASSWORD "XY"
 
 
-#define API_KEY "AIzaSyC7TSOG32sU0uzDHwziTPwpKkStG9gk8PI"
-#define DATABASE_URL "https://npkdetection-default-rtdb.firebaseio.com/"
+#define API_KEY "api_key"
+#define DATABASE_URL "database_url"
 
 
 
